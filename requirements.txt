@@ -1,0 +1,12 @@
+numpy<2.0
+pandas>=2.1,<3.0
+matplotlib>=3.8,<4.0
+scikit-learn>=1.3,<2.0
+tensorflow==2.16.1
+# Keras >=3.4 calls np.array(copy=None), which needs numpy 2 and crashes TF 2.16 training.
+keras>=3.0,<3.4
+# Dashboard (streamlit run app.py). starlette 1.x breaks streamlit's static file serving.
+streamlit>=1.35,<2
+starlette>=0.40,<1
+keras>=3.0,<3.4  # newer Keras breaks with TF 2.16 + numpy<2
+joblib>=1.3,<2.0
