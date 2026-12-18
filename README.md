@@ -22,6 +22,7 @@ On top of the proposal's core model, the project now includes:
 | Interactive dashboard | `streamlit run app.py` | All results, interactive charts, live fuzzy inference, CSV upload prediction |
 
 **Quick start (Windows):** `run_demo.bat` downloads the data, runs every step and opens the dashboard.
+To only view the included results: `streamlit run app.py`.
 
 ### Results: NASA POWER, Golden CO (NREL site), 2023, hourly, last 20% as test
 
@@ -235,7 +236,9 @@ period has little variation.
 
 ## 9. Output files
 
-After training, the `outputs/` folder contains:
+The repository ships with the `outputs/` from the NASA POWER run (results, charts and
+trained models), so `streamlit run app.py` works right after installing. Re-running the
+scripts overwrites them. The `outputs/` folder contains:
 
 | File | Purpose |
 |---|---|

@@ -1,0 +1,25 @@
+{
+    "MAE": 15.038674098792482,
+    "RMSE": 27.233052251089017,
+    "R2": 0.9776811291626286,
+    "daytime_MAE": 33.25027055528429,
+    "daytime_RMSE": 42.13711046793456,
+    "daytime_R2": 0.9405951714719764,
+    "target": "GHI",
+    "target_unit": "same unit as source CSV (commonly W/m\u00b2)",
+    "train_observations": 6984,
+    "test_observations": 1752,
+    "window_size": 24,
+    "features": [
+        "GHI",
+        "temperature",
+        "relative_humidity",
+        "wind_speed",
+        "hour_sin",
+        "hour_cos",
+        "doy_sin",
+        "doy_cos"
+    ],
+    "dataset": "data/nasa_power_golden_co_2023_2023.csv",
+    "fuzzy": false
+}
